@@ -14,6 +14,21 @@
     </td>
   </tr>
 </table>
+<h3>What The Principle Of Operation Means In Detail</h3>
+<table>
+  <tr>
+    <td align="center">
+      <img src="https://github.com/user-attachments/assets/f6f00e6a-f4d4-4e06-9fd1-be36d4b3f929" alt="How SDCS Works In Detail"/>
+      <br />
+      <sub><b>Normal Appendix Text No Explanation</b></sub>
+    </td>
+    <td align="center">
+      <img src="https://github.com/user-attachments/assets/6f264384-8ee3-46df-865b-46255a2f8b2c" alt="How SDCS Works In Detail With The Added Explanation"/>
+      <br />
+      <sub><b>The Explanation Added</b></sub>
+    </td>
+  </tr>
+</table>
 <h3>Live Discord And GitHub Status</h3>
 <div class="container">
   <div class="Live_Discord_Status"><img src="http://keeleanfamily.com/Discord_User_Status?Username=Blitz&Status=Disturb&GitUsername=NewAgent2025&Page=NLC_Encoding" alt="Discord Status And GitHub" /></div>
