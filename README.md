@@ -14,6 +14,23 @@
     </td>
   </tr>
 </table>
+<details>
+  <summary><strong>Both Patents In Full Detail Even Appendix 1</strong></summary>
+
+<table>
+  <tr>
+    <td align="center">
+      <img src="https://github.com/user-attachments/assets/3f969098-002a-427a-85e5-4a292dc607b4" alt="NL1005930C2 Patent In Detail" />
+      <br />
+      <sub><b>NL1005930C2 (1995) - First Patent In One</b></sub>
+    </td>
+    <td align="center">
+      <img src="https://github.com/user-attachments/assets/805d29ca-5c13-47a9-88d3-4a46da85cb1a" alt="NL1009908C2 Patent In Detail" />
+      <br />
+      <sub><b>NL1009908C2 (1999) – 2nd Patent In One</b></sub>
+    </td>
+  </tr>
+</table>
 <h3>What The Principle Of Operation Means In Detail</h3>
 <table>
   <tr>
@@ -29,6 +46,8 @@
     </td>
   </tr>
 </table>
+
+</details>
 <h3>Live Discord And GitHub Status</h3>
 <div class="container">
   <div class="Live_Discord_Status"><img src="http://keeleanfamily.com/Discord_User_Status?Username=Blitz&Status=Disturb&GitUsername=NewAgent2025&Page=NLC_Encoding" alt="Discord Status And GitHub" /></div>
